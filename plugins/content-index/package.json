@@ -60,6 +60,11 @@
     "quartzVersion": ">=5.0.0",
     "defaultOptions": {},
     "optionSchema": {},
-    "dependencies": []
+    "dependencies": [],
+    "capabilities": {
+      "provides": {
+        "files": ["static/contentIndex.json"]
+      }
+    }
   }
 }

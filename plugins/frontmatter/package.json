@@ -52,6 +52,11 @@
     "category": "transformer",
     "defaultOrder": 5,
     "defaultEnabled": true,
+    "capabilities": {
+      "provides": {
+        "data": ["frontmatter", "aliases"]
+      }
+    },
     "dependencies": [],
     "defaultOptions": {},
     "optionSchema": {}
