@@ -67,7 +67,6 @@
       "@quartz-community/obsidian-flavored-markdown",
       "@quartz-community/github-flavored-markdown",
       "@quartz-community/crawl-links",
-      "@quartz-community/hard-line-breaks",
       "@quartz-community/latex"
     ],
     "defaultOptions": {},
